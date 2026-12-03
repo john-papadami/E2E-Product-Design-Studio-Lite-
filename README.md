@@ -11,6 +11,8 @@ A lightweight, AI-assisted workspace built around the **E2E Product Design Frame
 [**Explore E2E Framework**](https://jpapadami.wixsite.com/home/e2e-product-design-framework)
 ·
 [**Open AI Studio app**](https://ai.studio/apps/a35d5a47-b199-492e-b5c3-0b2bb51b3462)
+·
+[**Try E2E Product Design Stuio**](https://e2e-product-design-studio.ai.studio/)
 
 </div>
 
