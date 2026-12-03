@@ -2,6 +2,8 @@
 
 # E2E Product Design Studio Lite
 
+<img width="1488" height="714" alt="E2E Stories" src="https://github.com/user-attachments/assets/6ccb09cc-9db3-42a3-b53b-83b134cb3822" />
+
 ### Turn product opportunities into a connected, end-to-end product vision.
 
 A lightweight, AI-assisted workspace built around the **E2E Product Design Framework** — connecting market context, customer needs, technical feasibility, user experience, and measurable outcomes.
