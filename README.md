@@ -8,9 +8,9 @@
 
 A lightweight, AI-assisted workspace built around the **E2E Product Design Framework** — connecting market context, customer needs, technical feasibility, user experience, and measurable outcomes.
 
-[**Explore the E2E Framework**](https://jpapadami.wixsite.com/home/e2e-product-design-framework)
+[**Explore E2E Framework**](https://jpapadami.wixsite.com/home/e2e-product-design-framework)
 ·
-[**Open the AI Studio app**](https://ai.studio/apps/a35d5a47-b199-492e-b5c3-0b2bb51b3462)
+[**Open AI Studio app**](https://ai.studio/apps/a35d5a47-b199-492e-b5c3-0b2bb51b3462)
 
 </div>
 
