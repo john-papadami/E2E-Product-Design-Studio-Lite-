@@ -28,16 +28,25 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4 lg:gap-6">
-        {/* Zone 1: Brand title wordmark */}
+        {/* Zone 1: Brand logo + title wordmark */}
         <button
           onClick={() => onSelectTab('blueprint')}
-          className="text-left group flex items-baseline gap-2 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 dark:focus-visible:ring-slate-100 rounded-md"
+          className="text-left group flex items-center gap-2.5 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 dark:focus-visible:ring-slate-100 rounded-md"
         >
-          <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
-            E2E Product Design Studio
+          <span className="w-9 h-9 rounded-lg overflow-hidden bg-white border border-slate-200/80 dark:border-slate-700/80 shrink-0 flex items-center justify-center">
+            <img
+              src="/assets/aistudio/E2E_e1668cee.jpg"
+              alt="E2E Product Design Studio logo"
+              className="w-full h-full object-cover"
+            />
           </span>
-          <span className="hidden xl:inline text-xs font-mono text-slate-500 dark:text-slate-400">
-            · 5-Story Pipeline
+          <span className="flex items-baseline gap-2">
+            <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+              E2E Product Design Studio
+            </span>
+            <span className="hidden xl:inline text-xs font-mono text-slate-500 dark:text-slate-400">
+              · 5-Story Pipeline
+            </span>
           </span>
         </button>
 
